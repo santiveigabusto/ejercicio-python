@@ -5,3 +5,6 @@ class Auto:
 
     def arrancar(self):
         return f"🚗 El vehículo {self.marca} {self.modelo} está en funcionamiento."
+    
+    def apagar(self):
+        return f"🚗 El vehículo {self.marca} {self.modelo} se ha apagado."
